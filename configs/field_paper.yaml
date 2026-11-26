@@ -1,0 +1,24 @@
+experiment: field_paper
+dataset: field
+data_path: reference/ddae-original/NEWREAL3_1.mat
+window_size: 512
+window_mode: per_trace_cover
+hop: null
+hidden_sizes: [512, 256, 128, 128, 256, 512]
+output_activation: linear
+loss: paper_corr_sq
+batch_size: 128
+epochs: 500
+learning_rate: 0.001
+val_frac: 0.2
+test_frac: 0.0
+seed: 42
+early_stopping_patience: 50
+shuffle: true
+transfer_from: results/weights/synthetic_paper100_final.weights.h5
+source_input_size: 256
+source_output_activation: linear
+freeze_transfer: false
+stop_threshold: 0.0025
+stop_threshold_abs: false
+results_dir: results

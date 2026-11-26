@@ -1,0 +1,13 @@
+# Core stack (latest stable as of 2026-11-16; GPU via CUDA 12.9 wheels)
+tensorflow[and-cuda]==2.21.0
+keras==3.15.1
+numpy==2.4.6
+scipy==1.17.1
+scikit-image==0.26.0
+matplotlib==3.11.2
+pandas==3.1.1
+pytest==9.2.0
+PyYAML==6.0.3
+tqdm==4.70.1
+segyio==1.9.15
+gdown==6.5.1

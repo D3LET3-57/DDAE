@@ -1,0 +1,18 @@
+experiment: synthetic_paper
+dataset: synthetic
+data_path: reference/ddae-original/DDAE_SYN.mat
+window_size: 256
+window_mode: per_trace_cover
+hop: null
+hidden_sizes: [512, 256, 128, 128, 256, 512]
+output_activation: relu
+loss: mse
+batch_size: 64
+epochs: 1000
+learning_rate: 0.001
+val_frac: 0.0
+test_frac: 0.3
+seed: 42
+early_stopping_patience: 0
+shuffle: true
+results_dir: results
